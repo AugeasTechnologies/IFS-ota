@@ -1,22 +1,22 @@
 {
-  "version": "4.1.39D",
+  "version": "4.1.39C",
   "name": "uc41_display",
   "family": "uc41",
   "model": "Gen4-uLCD-50DT-P (Diablo16)",
   "processor": "Picaso",
-  "xe": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.39D.4XE",
+  "xe": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.39C.4XE",
   "xe_sha256": "6d32f49777f68ef28ccd3d28b8ba26599d1629989b7e06923b235594e00f456f",
-  "cfg": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.39D.cfg",
+  "cfg": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.39C.cfg",
   "cfg_sha256": "ff31f6a34752ca53524286f207d718efddbaabefe9e084d2b775658df22064ba",
   "download_baud": 9600,
   "graphics": false,
   "reset": "usb-programmer",
-  "notes": "TEST BUILD for the bench - Universal Controller 4.1 (Tip Charger) display only. 4.1.39D = 4.1.39C plus one fix: if the RS232 safety loop blips open, the unit no longer stays in PLC mode afterwards (that left tips-in doing nothing at all until a power cycle). Everything else is 4.1.39C. On-screen label still reads 4.1.38. Program only (.4XE), uSD untouched.",
+  "notes": "Universal Controller 4.1 (Tip Charger) display - do NOT flash onto a Plasma StandAlone panel. 4.1.39C: auto-on when tips go in, auto-off ~1-2 s after tips come out under plasma EMI (brief plasma-off sensor check on a reading >90), plasma never past the slider time + 0.5 s (888 blinks if the cap acts), smoothed power/vac flow, timer/cooling fixes, STOP from any screen, pump stays on between cycles. 2026-11-23: a blip on the RS232 safety loop no longer leaves the unit in PLC mode (tips in did nothing until a power cycle). On-screen label still reads 4.1.38. Program only (.4XE), uSD untouched. Flash over a direct 4D USB programmer.",
   "source_repo": "AugeasTechnologies/plasma-charger-firmware",
-  "source_commit": "dd2c553",
+  "source_commit": "b31f412",
   "sig": {
     "alg": "ed25519",
     "key": "ota-1",
-    "value": "Dc6netl4e8io1YbI7420vWTzMemII2j2rvhGfW6eHuCRTZV+wrOoSBz/vkIquuxGoOoSASHX5XDj/eSxeNQFCA=="
+    "value": "XSeUI/7q/OezrAsPRf0VPKV32MJvMx85YuICB8Yf8e6bJLgK+dIrykMFjoWS5jLnA98B4/l6m6UNQM/Yn43uAg=="
   }
 }

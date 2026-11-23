@@ -68,7 +68,7 @@ unrebuildable (this happened: app 1.0.0→1.0.80 and panel 0.2.0 shipped from un
 | `IFS.exe` / `IFS-Setup.exe` / `mac/*.dmg` | `PlasmaKnife` |
 | `opta/plasma_opta.bin` | `opta-plasma-firmware` |
 | `display/plasma_display.4XE` | `Plasma-StandAlone-V0.1` |
-| `display-uc41/*.4XE` | `plasma-charger-firmware` (4.1.39C = commit 08cfaca), stamped in each manifest |
+| `display-uc41/*.4XE` | `plasma-charger-firmware` (4.1.39C = commit b31f412), stamped in each manifest |
 
 Current stamp status: `opta-latest.json` is stamped (1.3.0 = `opta-plasma-firmware@4c9477d`) and
 `latest.json` is stamped (app 1.0.82 = `PlasmaKnife@0efacfc`; 1.0.81 was the first app release built from
