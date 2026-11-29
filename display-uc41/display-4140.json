@@ -1,0 +1,62 @@
+{
+  "version": "4.1.40",
+  "name": "uc41_display",
+  "family": "uc41",
+  "program": "4dgl",
+  "model": "Gen4-uLCD-50DT-P (Diablo16)",
+  "processor": "Picaso",
+  "xe": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.40.4XE",
+  "xe_sha256": "8267babd6d32b410b4d4bcb6ae1bd6a95a98f05b2240ad25de5a01863b19a084",
+  "cfg": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.40.cfg",
+  "cfg_sha256": "7578e87f08b0aa5733b5af4b5fbe76e6a698e6dc3abdb33d7717b4f09570b67a",
+  "download_baud": 9600,
+  "graphics": true,
+  "reset": "usb-programmer",
+  "pair_id": 24033,
+  "card": [
+    {
+      "name": "UC1.GCI",
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.40/UC1.GCI",
+      "sha256": "a63c6a7c37573cb367fe914dbb0130200b0bb32450d8087cdc267e5ff5cf69da",
+      "size": 623740
+    },
+    {
+      "name": "UC2.GCI",
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.40/UC2.GCI",
+      "sha256": "a233a4e9bb53f4c594d980631a5ecb11ecb6894cf4a30f0aea4ea49a91527593",
+      "size": 834070
+    },
+    {
+      "name": "UC3.GCI",
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.40/UC3.GCI",
+      "sha256": "5b45d799dd81939df9e79a7ee8dae1dc2125fea8a8572b237712e7e8510eb4e5",
+      "size": 619142
+    },
+    {
+      "name": "UC4.GCI",
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.40/UC4.GCI",
+      "sha256": "54c95ebc1be60121d6172c8e39b2246229db82eab442022485a79e8b5a2396f1",
+      "size": 1037050
+    },
+    {
+      "name": "UCUI.PID",
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.40/UCUI.PID",
+      "sha256": "39ce92ba1301f9b06e07fb34fb9ce32dc76da623ac2f95db41cb10503125ec92",
+      "size": 5
+    },
+    {
+      "name": "UCUI.MAN",
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.40/UCUI.MAN",
+      "sha256": "2563c21d4c2a21a83c7eb537f52c993f4d6536e50e3326110df12108e632fcf5",
+      "size": 45296
+    }
+  ],
+  "notes": "Universal Controller 4.1 (Tip Charger) display, PureTip Controller design - do NOT flash onto a Plasma StandAlone panel. New hand-written program with its own graphics: IFS flashes the program, then uploads the graphics over the same cable (about 11 minutes including a byte-for-byte check). The 4.1.39C graphics stay on the card, so choosing 4.1.39C goes back with a program flash only. Screens read FW 4.1.40.",
+  "source_repo": "AugeasTechnologies/plasma-charger-firmware",
+  "source_commit": "a5ce508",
+  "sig": {
+    "alg": "ed25519",
+    "key": "ota-1",
+    "value": "9NhfYxziylxkatdaq9LB7c+5t4qLRMVyiXuJUdi7EAzoxyELDkwLBc6DFbxt7Ahb08KdwGIOZBfL1Lt8Bw5MCA=="
+  }
+}
