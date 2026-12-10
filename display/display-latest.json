@@ -11,9 +11,14 @@
   "graphics": false,
   "reset": "usb-programmer",
   "notes": "Plasma StandAlone display 0.2.0 - large batch of display fixes (frequency/voltage controls, Restore Defaults now persists, Serial Control button, settings read-back, removed a dead HV fire path, SD write guards). Logic .4XE; flash over a direct 4D USB programmer.",
+  "sig2": {
+    "alg": "ed25519",
+    "key": "ota-2",
+    "value": "wnz2X2JWsNcahcNOofosReM59Wf0eRmPmg0S3ljashw84Ev4lnlUpAjVmapNA6IH2QWd6PyzatVUNuZi+B/+AQ=="
+  },
   "sig": {
     "alg": "ed25519",
     "key": "ota-1",
-    "value": "WwVSq+LRVRF2JzkVNTkfv50tmKKZQI+Fj8AGNJ4FWT365R7Q5or7iqSujbb3hZd4v1ZO20T5vU3dKrzBEoR1Dg=="
+    "value": "KNs7Nte7iFw+hZpslBfWSaJr29jrxrP9w+XWbUOB2s2uTYZhtDpZhuOITstRVH0ccTrOIBZXsmlG25qONSexAQ=="
   }
 }

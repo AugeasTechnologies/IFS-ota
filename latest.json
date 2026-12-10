@@ -11,9 +11,14 @@
   "bundle": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/IFS-Control-Suite.zip",
   "bundle_sha256": "f3523949766aa9d694d9573db7ad54bf0e08d9bf86fe2eae1333cbf3e589ccd4",
   "bundle_version": "1.0.148",
+  "sig2": {
+    "alg": "ed25519",
+    "key": "ota-2",
+    "value": "a+g+fyXbtwNnl5GpE2lIzCENmJoWVjD/EayLeCuh9wPPWOfxVGk9IDh4Cz9074pjrx8miqI8VMYLwcUNQgBJBA=="
+  },
   "sig": {
     "alg": "ed25519",
     "key": "ota-1",
-    "value": "pbOdWgsWCMrGyCAPIQMprxGmRvdQLqIz8DNLwJ5ebWx6cvFbmbFVvqwabIy3Mm2+vifCSZqgRIqGX7ig2zA2CA=="
+    "value": "MdsxllU13pvSB6bUzBJtyGqCaGk0BWJVdziaLVOsdH85rrrb5BLFOWs9AMY8WnLtNOr5dLG2O2xKSAx9fSepBQ=="
   }
 }

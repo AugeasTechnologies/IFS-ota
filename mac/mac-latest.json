@@ -7,9 +7,14 @@
   "notes": "Default admin accounts now choose their own password at first sign-in. Updates and firmware are only accepted when signed by Augeas. Protocol 'Wait until idle' no longer moves on too early after Start. Open-source notices under the version number.",
   "source_repo": "AugeasTechnologies/PlasmaKnife",
   "source_commit": "852790b",
+  "sig2": {
+    "alg": "ed25519",
+    "key": "ota-2",
+    "value": "XkdXa1ehN4j2LnzRJJh08CQDVcnoNAKyqCfemp60KZHMy3W5GRvVGBPNxbLS0zI6c3E38L7Zj4DWHj9yq7QDCg=="
+  },
   "sig": {
     "alg": "ed25519",
     "key": "ota-1",
-    "value": "qXmn4T11U9svN0FYc3ejabABEonEKs7xlgLEpWjjtFp1Uxr34p8Fl1/1vwTZgARALnN9RHKtV4R9x3o3MxYdDQ=="
+    "value": "VBC8a6N4Km9DrIsSABYJAbUzKHcrPXKG9nU2iDKrRZ2UzGooVrRZRuCB1xn9VQjlg8shRb+aQRQ9FmOZdHqgBg=="
   }
 }

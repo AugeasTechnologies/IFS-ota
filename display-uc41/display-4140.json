@@ -54,9 +54,14 @@
   "notes": "Universal Controller 4.1 (Tip Charger) display, PureTip Controller design - do NOT flash onto a Plasma StandAlone panel. New hand-written program with its own graphics: IFS flashes the program, then uploads the graphics over the same cable (about 11 minutes including a byte-for-byte check). The 4.1.39C graphics stay on the card, so choosing 4.1.39C goes back with a program flash only. Screens read FW 4.1.40.",
   "source_repo": "AugeasTechnologies/plasma-charger-firmware",
   "source_commit": "a5ce508",
+  "sig2": {
+    "alg": "ed25519",
+    "key": "ota-2",
+    "value": "AVing0bNlqAPiCAWtoYnWyt3rJ/HPia+JH+stbLpkzRxdhw7CfmnPjHhTR6P++LJ+aCFXSYDzxDqloJ8uLAGCA=="
+  },
   "sig": {
     "alg": "ed25519",
     "key": "ota-1",
-    "value": "9NhfYxziylxkatdaq9LB7c+5t4qLRMVyiXuJUdi7EAzoxyELDkwLBc6DFbxt7Ahb08KdwGIOZBfL1Lt8Bw5MCA=="
+    "value": "ZVdpOqF9hOgHNdakflN3uvzJI3lgbrHQKGGtIXDqkaBU5bp+6445rcFIIoGTuTC+xfzkLFpCu3tAkX1dBUpOBw=="
   }
 }

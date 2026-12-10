@@ -54,9 +54,14 @@
   "notes": "TEST BUILD - bench only. Universal Controller 4.1 (PureTip Controller) display, do NOT flash onto a Plasma StandAlone panel. Tool profiles (1536 / 384 / 96 / MCS), redesigned home, Plasma Control in every mode. IFS flashes the program, then uploads the graphics over the same cable. Screens read FW 4.1.41.",
   "source_repo": "AugeasTechnologies/plasma-charger-firmware",
   "source_commit": "497e81d",
+  "sig2": {
+    "alg": "ed25519",
+    "key": "ota-2",
+    "value": "b1G5B0ZIzZfGcDA6XZLI8N9U7SsrchzgGCIjf+RwrfbyCsSx8jqamyHoXbF8fAIiHO1aDkG7REkiYsl/r1oDBg=="
+  },
   "sig": {
     "alg": "ed25519",
     "key": "ota-1",
-    "value": "plkQOZ03IYpJkUHeqocUaoxSVvfJwb+OljLrk7LP9EWbO6o89wMcfkqnHEA+LgHsOgfIMyIL561uLzUS7LdBCQ=="
+    "value": "AkQDwVd48eJyFd5jD/tFI1NwLmejGwMgdiJP3232WltLeCHd2NbxBfUHPQ8E80OccxazhUq+tiX2znNTN51iCw=="
   }
 }

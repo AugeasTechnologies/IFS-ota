@@ -14,9 +14,14 @@
   "notes": "Universal Controller 4.1 (Tip Charger) display - do NOT flash onto a Plasma StandAlone panel. 4.1.39C: auto-on when tips go in, auto-off ~1-2 s after tips come out under plasma EMI (brief plasma-off sensor check on a reading >90), plasma never past the slider time + 0.5 s (888 blinks if the cap acts), smoothed power/vac flow, timer/cooling fixes, STOP from any screen, pump stays on between cycles. 2026-11-23: a blip on the RS232 safety loop no longer leaves the unit in PLC mode (tips in did nothing until a power cycle). On-screen label still reads 4.1.38. Program only (.4XE), uSD untouched. Flash over a direct 4D USB programmer.",
   "source_repo": "AugeasTechnologies/plasma-charger-firmware",
   "source_commit": "b31f412",
+  "sig2": {
+    "alg": "ed25519",
+    "key": "ota-2",
+    "value": "uR5IuM6L1rXwV1zYy1U7c3+s3cCh0Mj118oKKOU2nxiUL0QfwUZjYSNjheCPtH244fCfhkX6FHAin8uzfzzUDw=="
+  },
   "sig": {
     "alg": "ed25519",
     "key": "ota-1",
-    "value": "XSeUI/7q/OezrAsPRf0VPKV32MJvMx85YuICB8Yf8e6bJLgK+dIrykMFjoWS5jLnA98B4/l6m6UNQM/Yn43uAg=="
+    "value": "6w+oRiTiKlibPY4ke69z0U+phTD9Q2Gt1nInCZWb5HDKifu4j9c2dyA09PwmWPy+ht+DHL1mHd2Sgg4DXKtsDg=="
   }
 }
