@@ -1,67 +1,62 @@
 {
-  "version": "4.1.41",
+  "version": "4.1.41.2",
   "name": "uc41_display",
   "family": "uc41",
   "program": "4dgl",
   "model": "Gen4-uLCD-50DT-P (Diablo16)",
   "processor": "Picaso",
-  "xe": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.41.4XE",
-  "xe_sha256": "a7576828e391437150d672a6bfbeb5047bcb9c44afc959d22b4ca9cac2e78a39",
-  "cfg": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.41.cfg",
+  "xe": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.41.2.4XE",
+  "xe_sha256": "cd0aeb421c4308667bec8adf6457a7039a26a2852af91f3ac4edf35f44fe6746",
+  "cfg": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.41.2.cfg",
   "cfg_sha256": "7578e87f08b0aa5733b5af4b5fbe76e6a698e6dc3abdb33d7717b4f09570b67a",
   "download_baud": 9600,
   "graphics": true,
   "reset": "usb-programmer",
-  "pair_id": 14898,
+  "pair_id": 9860,
   "card": [
     {
       "name": "UC1.GCI",
-      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.41/UC1.GCI",
-      "sha256": "fd00827d431a004ecf658caac82f6c94353af01d15c587e26fe0ba0eb364d987",
-      "size": 568006
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.41.2/UC1.GCI",
+      "sha256": "ce07324f1c9bc8cb8c3997e9c2eb023244f5116e4d75d9f1167a4c90fd5b97a9",
+      "size": 568036
     },
     {
       "name": "UC2.GCI",
-      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.41/UC2.GCI",
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.41.2/UC2.GCI",
       "sha256": "a233a4e9bb53f4c594d980631a5ecb11ecb6894cf4a30f0aea4ea49a91527593",
       "size": 834070
     },
     {
       "name": "UC3.GCI",
-      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.41/UC3.GCI",
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.41.2/UC3.GCI",
       "sha256": "a0666064b5087c3c7de0abc5623910d659d16f57047cda60923e1288acf774f0",
       "size": 1658118
     },
     {
       "name": "UC4.GCI",
-      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.41/UC4.GCI",
-      "sha256": "ec22878c585536f9fb285a6d5de93f0e618a5da178677d969351faf45d4aeb4f",
-      "size": 1024762
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.41.2/UC4.GCI",
+      "sha256": "10a50cd2e25a09a752843988360f28699037bd73ebf1442aa130119261a354bf",
+      "size": 1103098
     },
     {
       "name": "UCUI.PID",
-      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.41/UCUI.PID",
-      "sha256": "d8b6c8584a99227ec618815d14037b3ba5467c91465d92d0270b242cef982a8a",
-      "size": 5
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.41.2/UCUI.PID",
+      "sha256": "be42a5104be6ed115b1a230418334b747176d7551e850c7f0fbe64b563d55447",
+      "size": 4
     },
     {
       "name": "UCUI.MAN",
-      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.41/UCUI.MAN",
-      "sha256": "76dff01a283cf76d4b9ee6b5123626f7fee8cbde876b6e9e99b764e8c6467c57",
-      "size": 47175
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.41.2/UCUI.MAN",
+      "sha256": "2dc7280c332adb866132463a06ef41d72305d6398bd56462ea3a9b53756a4441",
+      "size": 47557
     }
   ],
-  "notes": "TEST BUILD - bench only. Universal Controller 4.1 (PureTip Controller) display, do NOT flash onto a Plasma StandAlone panel. Tool profiles (1536 / 384 / 96 / MCS), redesigned home, Plasma Control in every mode. IFS flashes the program, then uploads the graphics over the same cable. Screens read FW 4.1.41.",
+  "notes": "TEST BUILD - bench only. Universal Controller 4.1 (PureTip Controller) display, do NOT flash onto a Plasma StandAlone panel. 4.1.41 build 2: Test Plasma works with the RS232 safety loop open (STOP and an open HV plug loop still refuse); the IR sensor is checked when a plate tool is chosen (not detected / blocked); Clean IR sensor reminder after 1000 cycles or a weak beam. IFS flashes the program, then uploads the graphics over the same cable. Screens read FW 4.1.41.",
   "source_repo": "AugeasTechnologies/plasma-charger-firmware",
-  "source_commit": "497e81d",
-  "sig2": {
-    "alg": "ed25519",
-    "key": "ota-2",
-    "value": "b1G5B0ZIzZfGcDA6XZLI8N9U7SsrchzgGCIjf+RwrfbyCsSx8jqamyHoXbF8fAIiHO1aDkG7REkiYsl/r1oDBg=="
-  },
+  "source_commit": "cf06a28",
   "sig": {
     "alg": "ed25519",
-    "key": "ota-1",
-    "value": "AkQDwVd48eJyFd5jD/tFI1NwLmejGwMgdiJP3232WltLeCHd2NbxBfUHPQ8E80OccxazhUq+tiX2znNTN51iCw=="
+    "key": "ota-2",
+    "value": "w+m8uprO/h0OGyzbA/lpZI1hiqcORUss6NA5DNu7tJR1cMFvwrBI5T6S9Db6J8WDCwDnTZO3XG5b/Dp29hCtAA=="
   }
 }
