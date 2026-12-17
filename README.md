@@ -5,7 +5,7 @@
 > use — see [NOTICE.md](NOTICE.md).
 
 Public update channel for **IFS.exe** (the IonField Systems Control Center desktop app;
-source is private in `AugeasTechnologies/PlasmaKnife`).
+source is private in `AugeasTechnologies/pureplate-standalone`).
 
 The app checks `latest.json` on launch and self-updates when a newer version is published.
 
@@ -17,8 +17,8 @@ The app checks `latest.json` on launch and self-updates when a newer version is 
 | `IFS-Control-Suite.zip` | **The download to give a customer whose Windows flags `IFS.exe`.** Same app, but the program Windows launches is python.org's PSF-signed `python.exe`, which SmartScreen already trusts. Unzip, run the shortcut — no install, no admin. |
 | `IFS-Setup.exe` | The installer (Start menu, Add/Remove Programs, auto-launch watcher). |
 | `opta/plasma_opta.bin` | Opta station firmware, flashed by the app over USB. |
-| `display/plasma_display.4XE` + `.cfg` | **Plasma StandAlone** touch-panel firmware, flashed via a 4D programmer. Never flash it onto a Universal Controller 4.1 (Tip Charger) panel - it looks for `PLASMA~1.*` graphics on the uSD and the panel stays on "Mounting...". |
-| `display-uc41/` | **Universal Controller 4.1 (Tip Charger)** display firmware: `display-latest.json` and `display-emi.json` both = 4.1.39C, the bench-verified build (the only one kept; earlier builds are in git history). Program only; uses the `UNIVER~1.*`/`Universa.*` graphics already on the uSD. |
+| `display/plasma_display.4XE` + `.cfg` | **Plasma StandAlone** touch-panel firmware, flashed via a 4D programmer. Never flash it onto a Universal Controller 4.1 (PureTip Controller) panel - it looks for `PLASMA~1.*` graphics on the uSD and the panel stays on "Mounting...". |
+| `display-uc41/` | **Universal Controller 4.1 (PureTip Controller)** display firmware: `display-latest.json` and `display-emi.json` both = 4.1.39C, the bench-verified build (the only one kept; earlier builds are in git history). Program only; uses the `UNIVER~1.*`/`Universa.*` graphics already on the uSD. |
 | `display-uc41/display-4140.json` | **4.1.40** (PureTip Controller design, hand-written 4DGL program, commit a5ce508). Program + its own graphics in `card-4.1.40/` (UC1-4.GCI, UCUI.PID, UCUI.MAN; pair 24033), uploaded over serial by IFS 1.0.150 or later after the program flash. Older IFS versions never read this file. The 4.1.39C graphics stay on the card, so 4.1.39C remains the way back. |
 | `mac/IFS-Control-Suite-<ver>-mac-arm64.dmg` | **The Mac app** (macOS 11+, Apple silicon). Open the .dmg, drag IFS to Applications; the first launch needs right-click > Open (ad-hoc signed, not yet notarized). From 1.0.142 the Mac app updates itself from `mac/mac-latest.json` (one-click, like Windows). |
 | `latest.json`, `mac/mac-latest.json`, `opta/opta-latest.json`, `display/display-latest.json` | The manifests: version, download URL, sha256, source stamp. |
@@ -66,13 +66,13 @@ unrebuildable (this happened: app 1.0.0→1.0.80 and panel 0.2.0 shipped from un
 
 | Artifact | Source of truth |
 |----------|-----------------|
-| `IFS.exe` / `IFS-Setup.exe` / `mac/*.dmg` | `PlasmaKnife` |
+| `IFS.exe` / `IFS-Setup.exe` / `mac/*.dmg` | `pureplate-standalone` |
 | `opta/plasma_opta.bin` | `opta-plasma-firmware` |
 | `display/plasma_display.4XE` | `Plasma-StandAlone-V0.1` |
-| `display-uc41/*.4XE` | `plasma-charger-firmware` (4.1.39C = commit b31f412), stamped in each manifest |
+| `display-uc41/*.4XE` | `puretip-controller-firmware` (4.1.39C = commit b31f412), stamped in each manifest |
 
 Current stamp status: `opta-latest.json` is stamped (1.3.0 = `opta-plasma-firmware@4c9477d`) and
-`latest.json` is stamped (app 1.0.82 = `PlasmaKnife@0efacfc`; 1.0.81 was the first app release built from
+`latest.json` is stamped (app 1.0.82 = `pureplate-standalone@0efacfc`; 1.0.81 was the first app release built from
 committed source). Display 0.2.0 is still **not committed** — stamp it as part of catching that
 repo up.
 
@@ -87,4 +87,4 @@ missing on the build machine the script says so and warns you **not** to raise `
 
 ## Manifests are signed
 
-Every manifest here carries an Ed25519 `sig`. IFS 1.0.147+ refuses an unsigned or edited manifest, so any change to a manifest must be re-signed with `scripts/ota-sign.py` (PlasmaKnife repo) before it is pushed.
+Every manifest here carries an Ed25519 `sig`. IFS 1.0.147+ refuses an unsigned or edited manifest, so any change to a manifest must be re-signed with `scripts/ota-sign.py` (pureplate-standalone repo) before it is pushed.

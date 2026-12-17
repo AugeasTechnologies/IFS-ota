@@ -3,7 +3,7 @@
 This build changes how the app shuts plasma off on a run, a pause, a stop, a quit and an update.
 The simulators already pass it. It needs one pass on a real station before it goes to customers.
 
-**Needed:** a Windows PC, a Plasma StandAlone or Tip Charger with its Opta, and the display on its
+**Needed:** a Windows PC, a Plasma StandAlone or PureTip Controller with its Opta, and the display on its
 usual port. The Puretip tablet is optional.
 
 **Install:** download `IFS-1.0.149.exe` from the link you were sent and check its SHA-256 against

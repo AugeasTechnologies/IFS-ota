@@ -11,5 +11,5 @@ No new release of the app is needed.
 - Keep the line starting with `Version`. Without it, stations ignore this file and use the
   copy built into the app.
 - Plain text only. Line breaks are shown exactly as typed.
-- Also copy the final text into `EULA.txt` in the PlasmaKnife repo, so the next build ships it
+- Also copy the final text into `EULA.txt` in the pureplate-standalone repo, so the next build ships it
   and offline stations show it too.

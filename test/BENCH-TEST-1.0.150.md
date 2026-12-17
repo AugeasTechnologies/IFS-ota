@@ -1,11 +1,11 @@
-# IFS 1.0.150 + Tip Charger display 4.1.40 - bench checklist
+# IFS 1.0.150 + PureTip Controller display 4.1.40 - bench checklist
 
 1.0.150 contains everything in 1.0.149 (run `BENCH-TEST-1.0.149.md` first), plus the
-Tip Charger display choice. Use a real Tip Charger station with high voltage, tip sensor,
+PureTip Controller display choice. Use a real PureTip Controller station with high voltage, tip sensor,
 prox sensor and the RS232 safety-loop plug. Windows PC, 4D USB programmer on the display.
 
 ## A. Install 4.1.40 from the app
-1. Firmware screen -> display type "Universal Controller 4.1 (Tip Charger)" -> choose
+1. Firmware screen -> display type "Universal Controller 4.1 (PureTip Controller)" -> choose
    **4.1.40 (new)** -> Flash. Expect: program flash OK, then "Card graphics" progress
    (about 11 minutes: writing then checking each file), then "ok".
 2. The panel restarts on the PureTip Controller screens and reads FW 4.1.40.

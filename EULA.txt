@@ -29,7 +29,7 @@ IF YOU COMPLY WITH THESE LICENSE TERMS, YOU HAVE THE RIGHTS BELOW.
 
    a. Equipment. The software is licensed for one purpose only: to operate, monitor, configure,
       update and maintain plasma-cleaning and related laboratory equipment made or supplied by
-      IonField Systems or Augeas Technologies (for example Plasma StandAlone, Tip Charger /
+      IonField Systems or Augeas Technologies (for example Plasma StandAlone, PureTip Controller /
       Universal Controller, PlasmaSure and Puretip One stations), which you or your organisation
       lawfully own, lease or are authorised to operate (the "Equipment").
 
