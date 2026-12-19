@@ -1,6 +1,6 @@
 # IFS Control Suite - Privacy Statement
 
-_Last updated: 2026-11-19. Publisher: Augeas Technologies (software developer) for IonField Systems._
+_Last updated: 2026-12-18. Publisher: Augeas Technologies (software developer) for IonField Systems._
 
 The IFS Control Suite ("the application") is a desktop application that controls IonField
 plasma-station laboratory equipment: the Arduino Opta controller, 4D Systems touch displays, the
@@ -23,9 +23,13 @@ and IonField support them.
 version of the application or of the equipment firmware exists. These are anonymous HTTPS
 requests; like any download they reveal your IP address to GitHub.
 
-**Licence activation.** Licence files are checked on your computer, offline. If you activate or
-release a licence key, the key, the station identifier and the station name are sent to Augeas so
-it can issue the licence and count seats.
+**Licences and trials.** Licence files are checked on your computer, offline. If you start a trial,
+or activate, move or release a licence, the application sends Augeas the licence key or identifier,
+the station identifier and the station name. A trial also sends an identifier made from the
+computer, so that each computer has one trial, its time-zone offset, and the organisation, contact
+name and contact email you enter. Augeas also keeps a scrambled form of the internet address, to
+limit misuse. Augeas uses these to issue the licence, show who it is registered to, count the seats
+in use and contact you about it.
 
 **IFS AI (only if you set it up).** If you use IFS AI, your question and the station information
 needed to answer it are sent to the AI provider you chose (for example Anthropic, OpenAI, or a
