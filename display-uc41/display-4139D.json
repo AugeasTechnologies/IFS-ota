@@ -1,0 +1,22 @@
+{
+  "version": "4.1.39D",
+  "name": "uc41_display",
+  "family": "uc41",
+  "model": "Gen4-uLCD-50DT-P (Diablo16)",
+  "processor": "Picaso",
+  "xe": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.39D.4XE",
+  "xe_sha256": "2f4171ef5bded12d36c22f70fd9afd4169c1ee9378e675d3e6f355bd37a432e8",
+  "cfg": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.39D.cfg",
+  "cfg_sha256": "ff31f6a34752ca53524286f207d718efddbaabefe9e084d2b775658df22064ba",
+  "download_baud": 9600,
+  "graphics": false,
+  "reset": "usb-programmer",
+  "notes": "Universal Controller 4.1 (Tip Charger) display - do NOT flash onto a Plasma StandAlone panel. 4.1.39D = 4.1.39C plus a mag sensor fix: a change counts only after 60 ms steady; more than 6 edges in 2 s locks the sensor out (plasma off, mag LED blinks) until 3 s clear; no plasma at power-up with the magnet present. Sends MG,raw,debounced,glitches,locked,armed every 500 ms for the IFS Mag sensor window. Test channel, bench only. On-screen label still reads 4.1.38. Program only (.4XE), uSD untouched. Flash over a direct 4D USB programmer.",
+  "source_repo": "AugeasTechnologies/puretip-controller-firmware",
+  "source_commit": "bbdf5f6",
+  "sig": {
+    "alg": "ed25519",
+    "key": "ota-2",
+    "value": "WOvfDNQP4WlrD4EHjRZ0rD1blN1p1kqhUSmXzfERgFtScZxcnJTD3dkpw3FgKR9KQY2QFSELM7o4fuR8sAC0Cg=="
+  }
+}
