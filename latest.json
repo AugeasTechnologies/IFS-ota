@@ -1,24 +1,19 @@
 {
-  "version": "1.0.148",
+  "version": "1.0.165",
   "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/IFS.exe",
-  "sha256": "91f40a807c48e780522c86fd44a799ba11e2a24b79894f572c190cce3ae3b9cd",
+  "sha256": "a0b05c5d432dd9bc3db812bcffb3dae95eeb40b9e3dc7b83ab51cb51e13efc42",
   "installer": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/IFS-Setup.exe",
-  "installer_sha256": "c01fee6e81fb0a0800006794f371e1ec48547f45dba7887e283662ecedbb98a9",
-  "installer_version": "1.0.148",
-  "notes": "Tip Charger display firmware: choose which panel the unit has (Universal Controller 4.1 Tip Charger or Plasma StandAlone) and flash from that panel's own channel - 4.1 controllers get V4.1.38 or the 4.1.39 EMI-filter test build; a program for the other panel is refused. Flash my compiled build accepts any .4XE. Also brings Windows up to date: signed update manifests, choose your own password at first sign-in, firmware notices, refreshed diagrams. Built unsigned (no Authenticode) on GitHub Actions.",
-  "source_repo": "AugeasTechnologies/PlasmaKnife",
-  "source_commit": "1e03dac39820d2430be15d6dc46b4bbc6101345a",
+  "installer_sha256": "61acbdcbee02f8efae0c4acddb5d849022fa8a9abefeb25c584af700c4cf5d4a",
+  "installer_version": "1.0.165",
+  "notes": "Now signed by IonField Holdings LLC, so Windows recognises the publisher. Mag sensor window, display 4.1.39D test build next to 4.1.39C, Bioyond links on the Overview, PurePlate 3D view, longer PureTip mist and plasma in the demo. 3D views need IFS Suite Pro or the trial.",
+  "source_repo": "AugeasTechnologies/ifs-control-suite",
+  "source_commit": "4487839d9dc1ed7138e660742f37152d430254a0",
   "bundle": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/IFS-Control-Suite.zip",
-  "bundle_sha256": "f3523949766aa9d694d9573db7ad54bf0e08d9bf86fe2eae1333cbf3e589ccd4",
-  "bundle_version": "1.0.148",
-  "sig2": {
-    "alg": "ed25519",
-    "key": "ota-2",
-    "value": "a+g+fyXbtwNnl5GpE2lIzCENmJoWVjD/EayLeCuh9wPPWOfxVGk9IDh4Cz9074pjrx8miqI8VMYLwcUNQgBJBA=="
-  },
+  "bundle_sha256": "fac15fa03116df9af98ec10a8d1140f706af8aabe5386eb30d0148067aa1fee7",
+  "bundle_version": "1.0.165",
   "sig": {
     "alg": "ed25519",
-    "key": "ota-1",
-    "value": "MdsxllU13pvSB6bUzBJtyGqCaGk0BWJVdziaLVOsdH85rrrb5BLFOWs9AMY8WnLtNOr5dLG2O2xKSAx9fSepBQ=="
+    "key": "ota-2",
+    "value": "Lw07pC+Cmcmh1R5xeb9FWxRpFjp9tSL2fjd1tLkyPmt59xlDKHNNgtts7+0KVz+abvnvWNrz0c2lDiNcrO/DDQ=="
   }
 }
