@@ -1,0 +1,74 @@
+{
+  "version": "4.1.44",
+  "name": "uc41_display",
+  "family": "uc41",
+  "program": "4dgl",
+  "model": "Gen4-uLCD-50DT-P (Diablo16)",
+  "processor": "Picaso",
+  "xe": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.44.4XE",
+  "xe_sha256": "aff16fc5f258e19923de9c546d7b8bc44fe09bfe336ab6af1a10dec2d6a62d41",
+  "cfg": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.44.cfg",
+  "cfg_sha256": "7578e87f08b0aa5733b5af4b5fbe76e6a698e6dc3abdb33d7717b4f09570b67a",
+  "download_baud": 9600,
+  "graphics": true,
+  "reset": "usb-programmer",
+  "pair_id": 16013,
+  "card": [
+    {
+      "name": "UC1.GCI",
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.44/UC1.GCI",
+      "sha256": "bfb84e0d64e7a6e6c4d328472bf7bdd595ffaf6684f716a8c103a880d8bbde2b",
+      "size": 841550
+    },
+    {
+      "name": "UC2.GCI",
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.44/UC2.GCI",
+      "sha256": "806c881eac58fc7705d441a8f85492157f672a0be69265e5cae1caf644965e68",
+      "size": 911930
+    },
+    {
+      "name": "UC3.GCI",
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.44/UC3.GCI",
+      "sha256": "2216f678858cad7c3919f120050f7f45bfb1e294f6be7bb36be7077d0c36f61c",
+      "size": 1755910
+    },
+    {
+      "name": "UC4.GCI",
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.44/UC4.GCI",
+      "sha256": "81886239194a2b151cc832d5975d98136b9414c5bf4c73b9819b7ecb51b2ba41",
+      "size": 2033914
+    },
+    {
+      "name": "PP1.GCI",
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.44/PP1.GCI",
+      "sha256": "5f9b4b7ec0a51f1a5c9943bb5bf1a1ad7f7067a6d2207fadbcda89b9c21d5c11",
+      "size": 1782272
+    },
+    {
+      "name": "UCPP.4XE",
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.44/UCPP.4XE",
+      "sha256": "bc2704a215cd0947b7c92922e78dee9d5a575dab343d72787f056f70034fee68",
+      "size": 22756
+    },
+    {
+      "name": "UCUI.PID",
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.44/UCUI.PID",
+      "sha256": "fe506bf7287a8f2798c3355012cd266749adedeac2d13bcfbac3515d9ca2ef43",
+      "size": 5
+    },
+    {
+      "name": "UCUI.MAN",
+      "url": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/card-4.1.44/UCUI.MAN",
+      "sha256": "f158b11ef38bc61e82e873b0d9dbf434671d11b987ad8abc2c71c8f1dace24ae",
+      "size": 54659
+    }
+  ],
+  "notes": "TEST BUILD - bench only. Universal Controller 4.1 display for the PureTip Controller, with the PurePlate StandAlone screens. For Gen4-uLCD-50DT panels only, not 50DCT. Do the link and door interlock bench checks with high voltage disconnected before any plasma. IFS flashes the program, then uploads the graphics over the same cable. Screens read FW 4.1.44.",
+  "source_repo": "AugeasTechnologies/puretip-controller-firmware",
+  "source_commit": "2b77320",
+  "sig": {
+    "alg": "ed25519",
+    "key": "ota-2",
+    "value": "/jzcD/VGE6nEfDODoVBIjyFDycuKofwClKc9nRKxma8JDwh5Vu0p6UMEiSO4MaMWoA84DsYQKqvx/gRvSkJwCg=="
+  }
+}
