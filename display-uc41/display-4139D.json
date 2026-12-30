@@ -1,22 +1,22 @@
 {
-  "version": "4.1.39D",
+  "version": "4.1.39E",
   "name": "uc41_display",
   "family": "uc41",
   "model": "Gen4-uLCD-50DT-P (Diablo16)",
   "processor": "Picaso",
-  "xe": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.39D.4XE",
-  "xe_sha256": "9d7299f0956eaf8b4c5888c2068b2f60a00497fdc859198c67319f0e74ca9c16",
-  "cfg": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.39D.cfg",
+  "xe": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.39E.4XE",
+  "xe_sha256": "680638caddca1aede8c463fff35791034579134e5b89311205f8051dc8deb2ab",
+  "cfg": "https://raw.githubusercontent.com/AugeasTechnologies/IFS-ota/main/display-uc41/uc41_display_4.1.39E.cfg",
   "cfg_sha256": "ff31f6a34752ca53524286f207d718efddbaabefe9e084d2b775658df22064ba",
   "download_baud": 9600,
   "graphics": false,
   "reset": "usb-programmer",
-  "notes": "Universal Controller 4.1 (Tip Charger) display - do NOT flash onto a Plasma StandAlone panel. 4.1.39D = 4.1.39C plus a mag sensor fix: a change counts only after 60 ms steady; more than 6 edges in 2 s locks the sensor out (plasma off, mag LED blinks) until 3 s clear; no plasma at power-up with the magnet present. Serial: a plasma-start byte counts only when it arrives on its own (50 ms quiet before, only ! CR LF after), so letters inside text lines never start plasma; stop bytes act at once. Fixes the 'G' check precedence bug. Sends MG,raw,debounced,glitches,locked,armed every 500 ms for the IFS Mag sensor window. Test channel, bench only. On-screen label still reads 4.1.38. Program only (.4XE), uSD untouched. Flash over a direct 4D USB programmer.",
+  "notes": "4.1.39E = 4.1.39D with the prox sensor the right way round (input low = metal = plasma on, as in 4.1.39C) and the prox box start frame accepted. Test build. Program only (.4XE), uSD untouched.",
   "source_repo": "AugeasTechnologies/puretip-controller-firmware",
-  "source_commit": "c025083",
+  "source_commit": "f0fba4d",
   "sig": {
     "alg": "ed25519",
     "key": "ota-2",
-    "value": "IHaRH32SoQvdMiUm5hIV4t+Zm42+TdpFO5bUPLN1zGDTm27ORuWeMuoRyAUGgq24xZtFRJlGIdq4VSMfYWz4AA=="
+    "value": "G6+LzvCrEyxd9UjRuNQjSiJYle+tPWfy85EYNDbRM7Uv9ha5qVE3/w7g1DJTtDZrE2f7zHk4DXht88dwyeL+Bw=="
   }
 }
